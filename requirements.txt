@@ -1,0 +1,11 @@
+# Use Python 3.9, 3.10, or 3.11 (tensorflow-macos does not support 3.14)
+tensorflow-macos>=2.15.0,<2.17
+tensorflow-metal>=1.1.0
+numpy>=1.26.0,<2.0
+matplotlib>=3.8.0
+Pillow>=10.0.0
+mtcnn>=0.1.1
+kagglehub>=0.2.0
+tqdm>=4.66.0
+imageio>=2.34.0
+scikit-image>=0.23.0
